@@ -1,0 +1,1 @@
+-task StartClient -placeId 0 -universeId 0 -placeVersion 0 -server 23.158.232.71 -port 5440 -parentSessionGuid C53FA220-4B02-49AC-B867-5E9F27CD169F -playTestSessionGuid BFD37063-48F5-407E-ADBA-D6B3C0F73AFC -instanceId StudioPlayer_Host
